@@ -1,11 +1,16 @@
-# Chen Yu Chu — 朱貞佑 (PMP, ACP)
+# Chen Yu Chu · 朱貞佑
+
+*PMP, ACP — a builder of small, quiet rooms*
 
 Tea is an invitation to sit down.
-I turn old classics into small rooms you can enter — a bowl of matcha, a line of Shanghan Lun, a question on how machines should be governed.
+What I make are doorways: into a bowl of matcha still warm,
+into an old medical classic, line by patient line,
+into the question of how our machines ought to behave.
 
 ## Works
-- 🍵 [Traveling for Matcha with Xiao Xi](https://galaxymarttw-oss.github.io/matcha-travel/) — a picture book of tea, peace, and maps
-- 📜 [Jingfang Study Room](https://galaxymarttw-oss.github.io/jingfang-lab/) — the Shanghan Lun, line by line, made playable
-- 🤖 [AIGP Exam Prep](https://galaxymarttw-oss.github.io/aigp-prep/) — AI governance, studied in Chinese, one question at a time
+- 🍵 [Traveling for Matcha with Xiao Xi](https://galaxymarttw-oss.github.io/matcha-travel/) — tea, peace, and the maps we keep
+- 📜 [Jingfang Study Room](https://galaxymarttw-oss.github.io/jingfang-lab/) — the Shanghan Lun, made gentle enough to play
+- 🤖 [AIGP Exam Prep](https://galaxymarttw-oss.github.io/aigp-prep/) — AI governance, learned slowly, in Chinese
 
-*One encounter, one chance. May we still be in time for a bowl of matcha, while it is still here.*
+*One encounter, one chance —*
+*may we arrive in time for the matcha, while it is still here.*
