@@ -16,7 +16,7 @@ into the question of how our machines ought to behave.
 
 **Matcha** — Shops close, and their flavors vanish with them. This book keeps 707 of them, and the long history of tea, so that someone, someday, can still find a place to sit down. Its purpose is peace.
 
-**Jingfang** — The Shanghan Lun is a high threshold; many are kept outside it. This study room collates every line, character by character, against the Song-edition Zhao Kaimei text held at the National Palace Museum in Taipei, so ordinary readers may enter slowly, and an old medicine need not be lost.
+**Jingfang** — The Shanghan Lun is a high threshold; many are kept outside it. This study room collates every line, character by character, against the Song-edition Zhao Kaimei text at the National Palace Museum in Taipei — the Jingui Yaolue likewise follows the Palace's rare edition — gathers the herbs of Taiwan, and turns the pulse wave into something you can hear. Ordinary readers may enter slowly, and an old medicine need not be lost.
 
 **AIGP** — AI governance is a new road, and its examination speaks English. This system gives Chinese readers a path in — and not by knowledge alone: Guo Jing and Xiaolongnü from Jin Yong's wuxia novels walk into AI governance as animation and memory rhymes, so the rules are remembered, not merely read. That is unlike anything else on the market.
 
