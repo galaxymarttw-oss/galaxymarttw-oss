@@ -16,9 +16,9 @@ into the question of how our machines ought to behave.
 
 **Matcha** — Shops close, and their flavors vanish with them. This book keeps 707 of them, and the long history of tea, so that someone, someday, can still find a place to sit down. Its purpose is peace.
 
-**Jingfang** — The Shanghan Lun is a high threshold; many are kept outside it. This study room collates every line, character by character, against the Song-edition Zhao Kaimei text at the National Palace Museum in Taipei — the Jingui Yaolue likewise follows the Palace's rare edition — gathers the herbs of Taiwan and of the She, Dong, and Miao peoples, and turns the pulse wave into something you can hear. Ordinary readers may enter slowly, and an old medicine need not be lost.
+**Jingfang** — The Shanghan Lun sets a high threshold, and many readers remain outside it. Here, every line is collated, character by character, against the Song-edition Zhao Kaimei text preserved at the National Palace Museum in Taipei; the Jingui Yaolue likewise follows the Palace's rare edition. The herbs of Taiwan, and of the She, Dong, and Miao peoples, are gathered within, and the pulse wave is turned into sound, that it may be heard. Thus ordinary readers may enter, slowly — and an old medicine need not be lost.
 
-**AIGP** — AI governance is a new road, and its examination speaks English. This system gives Chinese readers a path in — and not by knowledge alone: Guo Jing and Xiaolongnü from Jin Yong's wuxia novels walk into AI governance as animation and memory rhymes, so the rules are remembered, not merely read. That is unlike anything else on the market.
+**AIGP** — AI governance is a new road, and its examination speaks another tongue. This system offers Chinese readers a way in — not by knowledge alone, but by story: Guo Jing and Xiaolongnü, out of Jin Yong's wuxia world, step into AI governance as animation and rhyme, so that the rules are remembered, not merely read. There is nothing quite like it on the market.
 
 Knowledge once lived in few hands. These are doorways, left open.
 
