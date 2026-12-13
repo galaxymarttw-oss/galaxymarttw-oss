@@ -12,5 +12,15 @@ into the question of how our machines ought to behave.
 - 📜 [Jingfang Study Room](https://galaxymarttw-oss.github.io/jingfang-lab/) — the Shanghan Lun, made gentle enough to play
 - 🤖 [AIGP Exam Prep](https://galaxymarttw-oss.github.io/aigp-prep/) — AI governance, learned slowly, in Chinese
 
+## What these works give
+
+**Matcha** — Shops close, and their flavors vanish with them. This book keeps 707 of them, and the long history of tea, so that someone, someday, can still find a place to sit down. Its purpose is peace.
+
+**Jingfang** — The Shanghan Lun is a high threshold; many are kept outside it. This study room opens the classic line by line, so ordinary readers may enter slowly, and an old medicine need not be lost.
+
+**AIGP** — AI governance is a new road, and its examination speaks English. This system gives Chinese readers a path in — questions, cards, and a mock exam — so more people may learn the rules well.
+
+Knowledge once lived in few hands. These are doorways, left open.
+
 *One encounter, one chance —*
 *may we arrive in time for the matcha, while it is still here.*
