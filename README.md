@@ -1,8 +1,11 @@
-# 朱貞佑 Chen Yu Chu（PMP、ACP）
+# Chen Yu Chu — 朱貞佑 (PMP, ACP)
 
-茶，是請人坐下。把經典做成可以點、可以玩的工具。
+Tea is an invitation to sit down.
+I turn old classics into small rooms you can enter — a bowl of matcha, a line of Shanghan Lun, a question on how machines should be governed.
 
-## 作品
-- 🍵 [跟著小浠去抹茶旅行](https://galaxymarttw-oss.github.io/matcha-travel/) — 抹茶繪本、世界茶史與抹茶地圖，宗旨是和平
-- 📜 [經方研習室](https://galaxymarttw-oss.github.io/jingfang-lab/) — 《傷寒論》互動學習，398 條逐條溯源、善本對照
-- 🤖 [AIGP 備考系統](https://galaxymarttw-oss.github.io/aigp-prep/) — IAPP AI 治理中文備考，250 題、翻面卡、模擬考
+## Works
+- 🍵 [Traveling for Matcha with Xiao Xi](https://galaxymarttw-oss.github.io/matcha-travel/) — a picture book of tea, peace, and maps
+- 📜 [Jingfang Study Room](https://galaxymarttw-oss.github.io/jingfang-lab/) — the Shanghan Lun, line by line, made playable
+- 🤖 [AIGP Exam Prep](https://galaxymarttw-oss.github.io/aigp-prep/) — AI governance, studied in Chinese, one question at a time
+
+*One encounter, one chance. May we still be in time for a bowl of matcha, while it is still here.*
